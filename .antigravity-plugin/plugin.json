@@ -1,0 +1,12 @@
+{
+  "name": "runbiz",
+  "displayName": "RunBiz",
+  "description": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+  "version": "1.0.0",
+  "logo": "./assets/logo.png",
+  "author": {
+    "name": "RunBiz by Mantissa",
+    "email": "hello@mantissatech.xyz",
+    "url": "https://runbiz.xyz"
+  }
+}

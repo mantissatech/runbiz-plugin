@@ -1,0 +1,28 @@
+{
+  "name": "runbiz",
+  "displayName": "RunBiz",
+  "version": "1.0.0",
+  "description": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+  "author": {
+    "name": "RunBiz by Mantissa",
+    "email": "hello@mantissatech.xyz",
+    "url": "https://runbiz.xyz"
+  },
+  "homepage": "https://runbiz.xyz",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://runbiz.xyz/ai",
+  "supportUrl": "https://runbiz.xyz/support",
+  "privacyPolicyUrl": "https://runbiz.xyz/privacy",
+  "termsOfServiceUrl": "https://runbiz.xyz/terms",
+  "license": "MIT",
+  "keywords": [
+    "bookkeeping",
+    "invoices",
+    "inventory",
+    "sales",
+    "small business",
+    "accounting",
+    "africa",
+    "nigeria"
+  ]
+}

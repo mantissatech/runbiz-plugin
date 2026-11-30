@@ -1,0 +1,15 @@
+{
+  "name": "runbiz",
+  "owner": {
+    "name": "RunBiz by Mantissa",
+    "email": "hello@mantissatech.xyz"
+  },
+  "plugins": [
+    {
+      "name": "runbiz",
+      "source": "./",
+      "description": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+      "version": "1.0.0"
+    }
+  ]
+}

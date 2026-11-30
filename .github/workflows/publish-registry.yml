@@ -1,0 +1,21 @@
+# Publish server.json to the official MCP Registry.
+# Runs when a version tag is pushed (for example v1.0.1).
+# Needs the secret MCP_REGISTRY_KEY: the hex Ed25519 private key
+# whose public key is in the runbiz.xyz DNS TXT record.
+name: Publish to MCP Registry
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Log in with the domain key
+        run: ./mcp-publisher login dns --domain runbiz.xyz --private-key "${{ secrets.MCP_REGISTRY_KEY }}"
+      - name: Publish
+        run: ./mcp-publisher publish

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "runbiz",
+  "version": "1.0.0",
+  "description": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+  "author": {
+    "name": "RunBiz by Mantissa",
+    "email": "hello@mantissatech.xyz",
+    "url": "https://runbiz.xyz"
+  },
+  "homepage": "https://runbiz.xyz",
+  "license": "MIT",
+  "logo": "./assets/logo.png",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "RunBiz",
+        "shortDescription": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+        "longDescription": "Ask about sales, stock, invoices and profit in plain words, and let your AI app do routine records: orders, invoices, supplier bills, expenses and stock counts. You choose what it may see and do; payments stay with you.",
+        "developerName": "RunBiz by Mantissa",
+        "capabilities": [],
+        "websiteURL": "https://runbiz.xyz",
+        "privacyPolicyURL": "https://runbiz.xyz/privacy",
+        "termsOfServiceURL": "https://runbiz.xyz/terms",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}

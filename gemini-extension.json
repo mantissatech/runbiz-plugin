@@ -1,0 +1,11 @@
+{
+  "name": "runbiz",
+  "version": "1.0.0",
+  "description": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "runbiz": {
+      "httpUrl": "https://api.runbiz.xyz/mcp"
+    }
+  }
+}

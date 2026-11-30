@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "xyz.runbiz/runbiz",
+  "title": "RunBiz",
+  "description": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+  "version": "1.0.0",
+  "websiteUrl": "https://runbiz.xyz/ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.runbiz.xyz/mcp"
+    }
+  ]
+}

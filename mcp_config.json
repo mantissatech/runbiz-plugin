@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "runbiz": {
+      "serverUrl": "https://api.runbiz.xyz/mcp"
+    }
+  }
+}
