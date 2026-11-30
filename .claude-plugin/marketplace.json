@@ -4,6 +4,9 @@
     "name": "RunBiz by Mantissa",
     "email": "hello@mantissatech.xyz"
   },
+  "metadata": {
+    "description": "RunBiz for AI apps: bookkeeping, sales, stock and invoices for small businesses in Africa."
+  },
   "plugins": [
     {
       "name": "runbiz",
