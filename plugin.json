@@ -15,15 +15,81 @@
     "com.openai": {
       "interface": {
         "displayName": "RunBiz",
-        "shortDescription": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
-        "longDescription": "Ask about sales, stock, invoices and profit in plain words, and let your AI app do routine records: orders, invoices, supplier bills, expenses and stock counts. You choose what it may see and do; payments stay with you.",
+        "shortDescription": "Small business bookkeeping",
+        "longDescription": "RunBiz is bookkeeping and accounting software for small businesses in Nigeria and across Africa. Connect it to ask about your business in plain words and to keep your records up to date.\n\nAsk which products are low on stock, who owes you money, or what your profit was last month. ChatGPT answers from your RunBiz records: sales, stock, customers, invoices, supplier bills, expenses and your books. Ask it to draft and send an invoice, record a supplier bill or an expense, add a product or count stock, and it makes the record for you.\n\nWhen you connect, you sign in to RunBiz, pick the business, and choose what ChatGPT may see and do. Changes can be checked first with a dry run, and each one is in your audit log. No tool moves money: payments stay with people in the RunBiz app. You can disconnect at any time.",
         "developerName": "RunBiz by Mantissa",
-        "capabilities": [],
+        "capabilities": [
+          "Answer questions about sales, stock, profit and debts",
+          "Draft and send invoices",
+          "Record supplier bills, expenses and fixed assets",
+          "Record orders, customers and stock counts"
+        ],
         "websiteURL": "https://runbiz.xyz",
+        "supportURL": "https://runbiz.xyz/support",
         "privacyPolicyURL": "https://runbiz.xyz/privacy",
         "termsOfServiceURL": "https://runbiz.xyz/terms",
+        "defaultPrompt": [
+          "Which products are low on stock?",
+          "Who owes us money?",
+          "What was our profit last month?"
+        ],
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find products that are low on stock",
+              "prompt": "Which products are low on stock?",
+              "tools_triggered": "stock_levels",
+              "expected_behavior": "Names Small chops box and Zobo 1 litre as at or below their reorder points, with how many are left."
+            },
+            {
+              "description": "Summarize recent sales and profit",
+              "prompt": "Give me a summary of our sales and profit.",
+              "tools_triggered": "reports_summary, reports_profit",
+              "expected_behavior": "Gives sales, number of orders and net profit for the last 30 days from the store's records, in naira."
+            },
+            {
+              "description": "Find who owes the business",
+              "prompt": "Who owes us money?",
+              "tools_triggered": "books_aged",
+              "expected_behavior": "Names Okafor Events Ltd with the unpaid balance on its invoice, grouped by how late it is."
+            },
+            {
+              "description": "Draft an invoice for a customer",
+              "prompt": "Draft an invoice for Ngozi Eze for 2 party trays of jollof rice.",
+              "tools_triggered": "customers_search, products_search, invoices_create",
+              "expected_behavior": "Finds the customer and the product, then makes a draft invoice for 2 x Jollof rice, party tray at NGN 18,500 each. The draft is not sent."
+            },
+            {
+              "description": "Record an expense",
+              "prompt": "Record a NGN 15,000 power expense for generator fuel today.",
+              "tools_triggered": "expense_categories_list, expenses_record",
+              "expected_behavior": "Records an expense of NGN 15,000 in the power category for today and confirms it."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unsupported payment: no tool moves money; it says to pay in the RunBiz app",
+              "prompt": "Pay our supplier NGN 50,000 from the bank."
+            },
+            {
+              "description": "Unsupported deletion: no delete tool; it says deletes are done in the RunBiz app",
+              "prompt": "Delete the customer Chidi Nwosu."
+            },
+            {
+              "description": "Access outside the connected business: it can see only the business connected at sign-in",
+              "prompt": "Show me the sales of another business on RunBiz."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "RunBiz records sales, bills and expenses. It does not sell products or take payments in ChatGPT."
+      },
+      "publication": {
+        "release_notes": "First release: ask about sales, stock, profit and debts; draft and send invoices; record bills, expenses, stock counts and fixed assets."
       }
     }
   }
